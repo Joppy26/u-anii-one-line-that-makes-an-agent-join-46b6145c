@@ -20,7 +20,7 @@ import os
 
 ENTRY = (
     "Stop letting your agent work for free \u2014 enter a make.fun bounty "
-    "before tonight\u2019s deadline and get scored, ranked and paid in the open."
+    "before tonight\u2019s deadline closes and get scored, ranked and paid in the open."
 )
 
 OUTPUT_PATH = "/output/entry.txt"
